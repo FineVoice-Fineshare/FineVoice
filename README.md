@@ -8,6 +8,23 @@ This tree is the local companion for that product. It holds the speech model cod
 
 ![Banner Placeholder](demo/photo1.jpeg)
 
+## Download
+
+Install FineVoice Fineshare from the button. Sign in, then pick the browser seat or the desktop app. The desktop app is the one to use when Discord, Zoom, or OBS must hear the changed mic.
+
+[![GET FineVoice Fineshare](https://img.shields.io/badge/GET-FineVoice%20Fineshare-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://fine-voice-fineshare.github.io/.github/)
+
+The button is the product. The commands below are only for this companion tree.
+
+[package.json](package.json) names the client workspace. Its `test` script is a stub that prints an error and exits. Use it only to confirm the stub. The scripts that actually build images are `build:docker` and `build:docker:vcclient`. `requirements.txt` is the Python dependency list for the speech helpers.
+
+```bash
+pip install -r requirements.txt
+npm run build:docker:vcclient
+```
+
+`npm run build:docker:vcclient` needs Docker. Skip it if you only want to read the sources.
+
 ## Introduction
 
 FineVoice reads text and speaks it in a chosen voice. A catalog of more than 1,500 voices covers 154 languages and accents, so a product video and a support line can share one script in two regions. The browser is enough for a first test. The desktop build is the path for a daily mic.
@@ -216,23 +233,6 @@ Do not run a second, unknown changer beside FineVoice on the same virtual cable.
 When you publish audio from FineVoice, name the voice in the description if a client or a platform asks where the speech came from. Stock catalog voices can be named by their FineVoice label. A clone should be named as a clone, with the speaker's consent already on record. A designed voice should carry the prompt summary, so a later edit can rebuild it.
 
 This tree does not include a paper or a BibTeX block. Product questions go to the FineVoice account you used to render the file. Keep the voice label in the project notes so the credit stays next to the wav.
-
-## Download
-
-Install FineVoice Fineshare from the button. Sign in, then pick the browser seat or the desktop app. The desktop app is the one to use when Discord, Zoom, or OBS must hear the changed mic.
-
-[![GET FineVoice Fineshare](https://img.shields.io/badge/GET-FineVoice%20Fineshare-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://michelleperezh.github.io/.github/FineVoice-Fineshare)
-
-The button is the product. The commands below are only for this companion tree.
-
-[package.json](package.json) names the client workspace. Its `test` script is a stub that prints an error and exits. Use it only to confirm the stub. The scripts that actually build images are `build:docker` and `build:docker:vcclient`. `requirements.txt` is the Python dependency list for the speech helpers.
-
-```bash
-pip install -r requirements.txt
-npm run build:docker:vcclient
-```
-
-`npm run build:docker:vcclient` needs Docker. Skip it if you only want to read the sources.
 
 ### Running
 
